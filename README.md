@@ -15,10 +15,10 @@ I believe technology alone isn't enough, people must also learn to protect thems
 <br/>
 <br/>
 
-``<p align="center">
+<!--<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=thegideonjohn&show_icons=true&theme=tokyonight" alt="My GitHub Stats" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thegideonjohn&layout=compact&theme=tokyonight" alt="My Top Languages" />
-</p>``
+</p>-->
