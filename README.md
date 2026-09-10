@@ -4,7 +4,7 @@
 
 ---
 
-I'm a GRC Practitioner and MSc Cybersecurity student focused on AI governance and Human Risk Management. I draw on my technical engineering background to solve human-centric security challenges.
+I'm a GRC Practitioner and MSc Cybersecurity student focused on AI governance and Human Risk Management. I draw on my technical engineering background to solve security challenges at the human and business layers.
 
 I believe technology alone isn't enough; people must also be equipped to protect themselves. That's why I contribute on both fronts: developing user-centric security tools and breaking down cyber risks through storytelling to help people stay safe online.
 
