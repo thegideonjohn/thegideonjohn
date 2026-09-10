@@ -1,6 +1,6 @@
 # Gideon John Utong
 
-**Cybersecurity Awareness ‣ Cloud Security**
+**Cybersecurity & GRC**
 
 ---
 
